@@ -12,7 +12,7 @@ Icon size must be: 150x150px
 
 ![icon_folder_example](https://imgur.com/uVvWaSb.png)
 
-## 2. Place your new "achievements.json" in the "res://gd_achievements" folder
+# 2. Place your new "achievements.json" in the "res://gd_achievements" folder
 
 As you can see, the structure of JSON file is simple and you can use fields like you want.
 
@@ -28,7 +28,7 @@ The mandatory default fields are:
 
 You can add or remove the others to your liking.
 
-## 3. Open your Godot project, place "AchievementNotifications" node to scene you want
+# 3. Open your Godot project, place "AchievementNotifications" node to scene you want
 
 ![node_add_example](https://imgur.com/UQnBXmU.png)
 
