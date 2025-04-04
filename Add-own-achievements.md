@@ -48,6 +48,8 @@ To get the achievements, you will need to call the singleton `AchievementManager
 - `progress_achievement(key, progress)` - If your achievement has a progression number (i.e., die 100 times), you can call this function with the amount you want to add to the progress. It checks the `current_progress` of an achievement against it's `goal`, if it's higher, it will trigger the notification and mark your achievement as `achieved: true`
 - `unlock_achievement(key)` - Instantly unlocks an achievement (if it's not already unlocked) and triggers the notification
 
+More info about API functions you can read in [achievement manager API section](https://github.com/5FB5/gd-achievements/wiki/Achievement-Manager-API)
+
 ![code](https://imgur.com/sMhvf6T.png)
 
 As a result you'll see something like this
