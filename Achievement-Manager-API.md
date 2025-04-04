@@ -1,5 +1,3 @@
-# All methods can be called from the AchievementManager singleton:
-
 * ```progress_achievement(key, progress)``` - **Set progress value for an achievement**
 
 * ```unlock_achievement(key)``` - **Unlock an achievement and call notification**
